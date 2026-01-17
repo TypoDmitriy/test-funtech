@@ -1,0 +1,300 @@
+@import 'variables';
+@import '@fontsource/poppins/400.css';
+@import '@fontsource/poppins/500.css';
+@import '@fontsource/poppins/600.css';
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/500.css';
+@import '@fontsource/inter/600.css';
+@import '@fontsource/public-sans/400.css';
+@import '@fontsource/public-sans/500.css';
+@import '@fontsource/public-sans/600.css';
+
+.link-accent-inter {
+  font-family: 'Inter', sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 26.74px;
+
+  @media (max-width: $breakpoint-tablet) {
+    font-size: 14px;
+    line-height: 16px;
+  }
+
+  @media (max-width: $breakpoint-mobile) {
+    font-size: 40px;
+    line-height: 42px;
+  }
+}
+
+.button-accent-inter {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 22px;
+
+  @media (max-width: $breakpoint-tablet) {
+    font-size: 11.5px;
+    line-height: 17.25px;
+  }
+  @media (max-width: $breakpoint-mobile) {
+    font-size: 20px;
+    line-height: 22px;
+  }
+}
+
+.button-accent-poppins {
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 100%;
+  @media (max-width: $breakpoint-tablet) {
+    font-size: 11.57px;
+  }
+  @media (max-width: $breakpoint-mobile) {
+    font-size: 11.66px;
+  }
+}
+
+.title-poppins {
+  font-family: 'Poppins', sans-serif;
+  font-size: 76px;
+  font-weight: 600;
+  line-height: 84px;
+  margin: 0;
+  @media (max-width: $breakpoint-tablet) {
+    font-size: 54px;
+    line-height: 62px;
+  }
+  @media (max-width: $breakpoint-mobile) {
+    font-size: 48px;
+    line-height: 54px;
+  }
+}
+
+.subtext-inter {
+  font-family: 'Inter', sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 28px;
+  @media (max-width: $breakpoint-tablet) {
+    font-size: 13px;
+    line-height: 18px;
+  }
+  @media (max-width: $breakpoint-mobile) {
+    font-size: 11px;
+    line-height: 17.7px;
+  }
+}
+
+.subtext-accent-inter {
+  font-family: 'Inter', sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 28px;
+  @media (max-width: $breakpoint-tablet) {
+    font-size: 13px;
+    line-height: 18px;
+  }
+  @media (max-width: $breakpoint-mobile) {
+    font-size: 11px;
+    line-height: 17.7px;
+  }
+}
+
+.subtitle-public-sans {
+  font-family: 'Public Sans', sans-serif;
+  font-size: 36px;
+  font-weight: 600;
+  line-height: 42px;
+  @media (max-width: $breakpoint-tablet) {
+    font-size: 26px;
+    line-height: 30px;
+  }
+}
+
+.subtitle-accent-public-sans {
+  font-family: 'Public Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+  @media (max-width: $breakpoint-tablet) {
+    font-size: 9px;
+    line-height: 13px;
+  }
+}
+
+.subtitle-accent-inter {
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 26px;
+  @media (max-width: $breakpoint-tablet) {
+    font-size: 9px;
+    line-height: 13px;
+  }
+}
+
+.subtitle-poppins {
+  font-family: 'Poppins', sans-serif;
+  font-size: 46px;
+  font-weight: 600;
+  line-height: 48px;
+  @media (max-width: $breakpoint-tablet) {
+    font-size: 32px;
+    line-height: 36px;
+  }
+  @media (max-width: $breakpoint-mobile) {
+    font-size: 30px;
+    line-height: 30px;
+  }
+}
+
+.card-time {
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 100%;
+  @media (max-width: $breakpoint-tablet) {
+    font-size: 10.5px;
+  }
+  @media (max-width: $breakpoint-mobile) {
+    font-size: 10.5px;
+  }
+}
+
+.card-title {
+  font-family: 'Poppins', sans-serif;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 24px;
+  @media (max-width: $breakpoint-tablet) {
+    font-size: 16px;
+    line-height: 18px;
+  }
+}
+
+.card-subtitle {
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 100%;
+  @media (max-width: $breakpoint-tablet) {
+    font-size: 11px;
+  }
+}
+
+.card-number {
+  font-family: 'Poppins', sans-serif;
+  font-size: 16.47px;
+  font-weight: 500;
+  line-height: 150%;
+  @media (max-width: $breakpoint-tablet) {
+    font-size: 12px;
+  }
+}
+
+.card-button {
+  font-family: 'Poppins', sans-serif;
+  font-size: 14.12px;
+  font-weight: 600;
+  line-height: 150%;
+  @media (max-width: $breakpoint-tablet) {
+    font-size: 10.59px;
+  }
+}
+
+
+.title-accent-poppins {
+  font-family: 'Poppins', sans-serif;
+  font-size: 45px;
+  font-weight: 600;
+  line-height: 48px;
+  @media (max-width: $breakpoint-tablet) {
+    font-size: 33.75px;
+    line-height: 36px;
+  }
+  @media (max-width: $breakpoint-mobile) {
+    font-size: 24px;
+    line-height: 24px;
+  }
+}
+
+.subtitle-accent-poppins {
+  font-family: 'Poppins', sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 22px;
+
+  @media (max-width: $breakpoint-tablet) {
+    font-size: 15px;
+    line-height: 16.5px;
+  }
+  @media (max-width: $breakpoint-mobile) {
+    font-size: 10px;
+    line-height: 130%;
+  }
+}
+
+.button-poppins {
+  font-family: 'Poppins', sans-serif;
+  font-size: 21.36px;
+  font-weight: 600;
+  line-height: 130%;
+  @media (max-width: $breakpoint-tablet) {
+    font-size: 16.02px;
+  }
+  @media (max-width: $breakpoint-mobile) {
+    font-size: 10.58px;
+  }
+}
+
+.title-logo {
+  font-family: 'Poppins', sans-serif;
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 130%;
+  @media (max-width: $breakpoint-tablet) {
+    font-size: 21.33px;
+  }
+  @media (max-width: $breakpoint-mobile) {
+    font-size: 22px;
+    line-height: 24px;
+  }
+}
+
+.link-inter {
+  font-family: 'Inter', sans-serif;
+  font-size: 17.83px;
+  font-weight: 500;
+  line-height: 26.74px;
+  @media (max-width: $breakpoint-tablet) {
+    font-size: 12.68px;
+    line-height: 19.02px;
+  }
+  @media (max-width: $breakpoint-mobile) {
+    font-size: 14px;
+    line-height: 18.88px;
+  }
+}
+
+.label-accent-inter {
+  font-family: 'Inter', sans-serif;
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 25px;
+  @media (max-width: $breakpoint-tablet) {
+    font-size: 12.09px;
+    line-height: 17.78px;
+  }
+  @media (max-width: $breakpoint-mobile) {
+    font-size: 14px;
+    line-height: 16px;
+  }
+}
+
+.label-accent {
+  font-family: 'Poppins', sans-serif;
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 12px;
+}
