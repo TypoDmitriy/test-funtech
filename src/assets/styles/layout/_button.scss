@@ -1,0 +1,15 @@
+.button {
+  background: none;
+  border: none;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.button-contained {
+  color: rgba(255, 255, 255, 1);
+  background: rgba(20, 20, 22, 1);
+}
+
+.button-outlined {
+  border: 1px solid rgba(0, 0, 0, 1);
+}

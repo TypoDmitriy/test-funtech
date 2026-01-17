@@ -1,0 +1,122 @@
+@import '../core/colors';
+@import '../core/core';
+
+.bottom-container {
+  background: $black-color;
+  padding: 88px 97px 86px;
+  @media (max-width: $breakpoint-tablet) {
+    padding: 60px 69px;
+  }
+  @media (max-width: $breakpoint-mobile) {
+    padding: 52px 24px 40px;
+  }
+
+  .bottom {
+    width: 100%;
+
+    .link-container {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      .logo-container {
+        display: flex;
+        align-items: center;
+
+        path {
+          fill: rgba(255, 255, 255, 1);
+        }
+
+        svg {
+          height: 65px;
+          width: 65px;
+          @media (max-width: $breakpoint-tablet) {
+            height: 46px;
+            width: 46px;
+          }
+        }
+
+        h4 {
+          fill: rgba(255, 255, 255, 1);
+          margin-left: 10px;
+          color: white;
+        }
+      }
+    }
+
+    .line {
+      height: 1px;
+      margin-top: 25px;
+      width: 100%;
+      background: rgba(129, 129, 129, 1);
+      opacity: 25%;
+    }
+
+    .messengers-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 56px;
+
+      p {
+        color: rgba(153, 153, 153, 1);
+      }
+    }
+  }
+
+  .messengers {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    @media (max-width: $breakpoint-tablet) {
+      gap: 28px;
+    }
+    @media (max-width: $breakpoint-mobile) {
+      gap: 10px;
+    }
+
+    svg {
+      @media (max-width: $breakpoint-tablet) {
+        height: 17px;
+        width: 17px;
+      }
+
+      path {
+        fill: rgba(83, 83, 83, 1);
+      }
+
+      &:hover {
+        path {
+          fill: rgba(255, 255, 255, 1);
+        }
+      }
+    }
+  }
+
+  .links {
+    gap: 70px;
+    display: flex;
+    @media (max-width: $breakpoint-mobile) {
+      flex-direction: column;
+    }
+    @media (max-width: $breakpoint-tablet) {
+      gap: 50px;
+    }
+
+    button {
+      @media (max-width: $breakpoint-mobile) {
+        margin-top: 30px;
+      }
+    }
+
+    p {
+      color: rgba(185, 185, 185, 1);
+      @media (max-width: $breakpoint-mobile) {
+        margin-top: 30px;
+      }
+    }
+  }
+
+
+}

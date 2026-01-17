@@ -1,0 +1,105 @@
+@import '../core/colors';
+@import '../core/core';
+
+.banner-container {
+  padding: 120px 97px;
+  @media (max-width: $breakpoint-tablet) {
+    padding: 90px 67px;
+  }
+  @media (max-width: $breakpoint-mobile) {
+    padding: 70px 30px 162px;
+  }
+
+  .banner {
+    background: $black-color;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 311px;
+    border-radius: 30px;
+    padding: 31px;
+    text-align: center;
+    @media (max-width: $breakpoint-tablet) {
+      padding: 23.25px 22.14px;
+    }
+    @media (max-width: $breakpoint-mobile) {
+      padding: 22px 30px;
+      flex-direction: column;
+    }
+
+    .left {
+      h4 {
+        color: white;
+      }
+
+      p {
+        margin-top: 20px;
+        color: rgba(212, 212, 212, 1);
+      }
+
+      .buttons {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+        margin-top: 57px;
+        @media (max-width: $breakpoint-tablet) {
+          margin-top: 42px;
+        }
+        @media (max-width: $breakpoint-mobile) {
+          margin-top: 22px;
+        }
+
+        button {
+          height: 68px;
+          border-radius: 12px;
+          @media (max-width: $breakpoint-tablet) {
+            height: 51px;
+            border-radius: 9px;
+          }
+          @media (max-width: $breakpoint-mobile) {
+            height: 34px;
+            border-radius: 6.05px;
+          }
+        }
+
+        .left-btn {
+          background: rgba(255, 255, 255, 1);
+          padding: 0 24px;
+          @media (max-width: $breakpoint-tablet) {
+            padding: 0 18px;
+          }
+          @media (max-width: $breakpoint-mobile) {
+            padding: 0 13px;
+          }
+
+          p {
+            color: $black-color;
+          }
+        }
+
+        .right-btn {
+          padding: 0 29px;
+          border: 2px solid rgba(255, 255, 255, 1);
+          @media (max-width: $breakpoint-tablet) {
+            padding: 0 22px;
+          }
+          @media (max-width: $breakpoint-mobile) {
+            padding: 0 15px;
+          }
+
+          p {
+            color: rgba(255, 255, 255, 1);
+          }
+        }
+      }
+    }
+
+    svg {
+      height: 100%;
+      @media (max-width: $breakpoint-mobile) {
+        margin-top: 40px;
+      }
+    }
+  }
+}

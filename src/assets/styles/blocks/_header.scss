@@ -1,0 +1,78 @@
+@import '../core/core';
+
+$header-margin-top: 99px !default;
+$header-margin-top-tablet: 72px !default;
+$header-margin-top-mobile: 30px !default;
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: calc(100vw - (97px * 2));
+  margin: 0 auto;
+  margin-top: 45px;
+  height: 54px;
+
+  @media (max-width: $breakpoint-tablet) {
+    margin-top: 32px;
+    height: 40px;
+    width: calc(100vw - (67px * 2));
+  }
+
+  @media (max-width: $breakpoint-mobile) {
+    margin-top: 30px;
+    height: 76px;
+    width: calc(100vw - (30px * 2));
+  }
+
+  .logo {
+    height: 53px;
+    @media (max-width: $breakpoint-tablet) {
+      height: 38px;
+    }
+    @media (max-width: $breakpoint-mobile) {
+      height: 46px;
+    }
+  }
+
+  .header-left {
+    display: flex;
+    align-items: center;
+
+    .header-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 436px;
+      margin-left: 66px;
+      @media (max-width: $breakpoint-tablet) {
+        width: 319px;
+        margin-left: 40px;
+      }
+      @media (max-width: $breakpoint-mobile) {
+        display: none;
+      }
+    }
+  }
+
+  .drawer-btn {
+    display: none;
+    @media (max-width: $breakpoint-mobile) {
+      display: flex;
+    }
+  }
+
+  .button-wallet {
+    height: 54px;
+    padding: 0 24px;
+    border-radius: 16px;
+    @media (max-width: $breakpoint-tablet) {
+      height: 40px;
+      border-radius: 11.5px;
+      padding: 0 16px;
+    }
+    @media (max-width: $breakpoint-mobile) {
+      display: none;
+    }
+  }
+}

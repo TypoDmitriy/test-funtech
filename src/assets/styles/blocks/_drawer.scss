@@ -1,0 +1,40 @@
+@import '../blocks/header';
+@import '../core/core';
+
+.drawer-container {
+  height: calc(100vh - $header-margin-top-mobile);
+  width: 100vw;
+  padding: 44px 30px 40px;
+
+  .list {
+    text-transform: uppercase;
+    flex-direction: column;
+    color: rgba(96, 96, 96, 1);
+  }
+
+  .links {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-top: 44px;
+
+    svg {
+      height: 24px;
+      width: 24px;
+
+      path {
+        fill: rgba(83, 83, 83, 1);
+      }
+    }
+  }
+
+  .wallet-btn {
+    width: 100%;
+    height: 60px;
+    border-radius: 15px;
+    position: fixed;
+    bottom: 40px;
+    left: 0;
+    right: 0;
+  }
+}

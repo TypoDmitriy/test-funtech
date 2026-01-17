@@ -1,6 +1,20 @@
 {
   "compilerOptions": {
-    "target": "es5",
+    "target": "esnext",
+    "baseUrl": "./src",
+    "paths": {
+      "api/*": ["api/*"],
+      "assets/*": ["assets/*"],
+      "components/*": ["components/*"],
+      "constants/*": [ "constants/*"],
+      "enums/*": ["enums/*"],
+      "mui/*": ["mui/*"],
+      "pages/*": ["pages/*"],
+      "PlanetaUI/*": ["PlanetaUI/*"],
+      "store/*": ["store/*"],
+      "types/*": ["types/*"],
+      "utils/*": ["utils/*"],
+    },
     "lib": [
       "dom",
       "dom.iterable",
@@ -18,7 +32,8 @@
     "resolveJsonModule": true,
     "isolatedModules": true,
     "noEmit": true,
-    "jsx": "react-jsx"
+    "jsx": "react-jsx",
+    "typeRoots": ["node_modules/@types", "src/types"]
   },
   "include": [
     "src"
